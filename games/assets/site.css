@@ -237,7 +237,7 @@ dl.credit { display: grid; grid-template-columns: max-content minmax(0, 1fr); ga
 .seq img { border-radius: 10px; aspect-ratio: 4 / 5; object-fit: cover; background: #2b2f36; }
 .seq figcaption { counter-increment: step; }
 .seq figcaption::before { content: counter(step) "\2002"; font-weight: 700; color: var(--ink); }
-.cast { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 1.4rem; }
+.cast { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 1.4rem; }
 .cast img { border-radius: 8px; aspect-ratio: 1 / 1; object-fit: cover; background: #2b2f36; }
 .cast figcaption { font-family: var(--sans); font-size: 0.78rem; text-align: center; margin-top: 0.35rem; color: var(--ink-2); }
 .split-note { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 28px; margin-top: 2rem; font-family: var(--sans); font-size: 0.92rem; line-height: 1.5; }
@@ -350,7 +350,7 @@ dl.credit { display: grid; grid-template-columns: max-content minmax(0, 1fr); ga
 	.thal .pair { grid-template-columns: minmax(0, 1fr); }
 	.shorts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.seq { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-	.cast { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.cast { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.trio { grid-template-columns: minmax(0, 1fr); }
 	.quad { grid-template-columns: minmax(0, 1fr); }
 	.saga { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 8px; }
@@ -447,7 +447,7 @@ dl.credit { display: grid; grid-template-columns: max-content minmax(0, 1fr); ga
 	.alpha-intro { margin-bottom: 5mm; }
 	.pipeline { margin-top: 0; }
 	.seq { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3mm; margin-top: 5mm; }
-	.cast { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2mm; }
+	.cast { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2mm; max-width: 66%; }
 	.split-note { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 8.8pt; margin-top: 5mm; }
 	.cap { font-size: 8.6pt; color: #575248; }
 	.cap b { color: #1a1815; }
